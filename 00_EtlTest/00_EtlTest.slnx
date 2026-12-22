@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="00_EtlTest/00_EtlTest.vcxproj" Id="bca6a4b1-fbaf-4d95-b477-3fb8740c286a" />
+</Solution>
