@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="00_EtlTest/00_EtlTest/00_EtlTest.vcxproj" Id="bca6a4b1-fbaf-4d95-b477-3fb8740c286a" />
+  <Project Path="01_ProgramStructure/01_ProgramStructure.vcxproj" Id="83192df9-4eb2-4715-a18b-0bf20dc0b391" />
+  <Project Path="02_TypesAndMemory/02_TypesAndMemory.vcxproj" Id="2221e5ac-a6a1-4775-ada9-1958eb0b0802" />
+  <Project Path="03_PointersAndArrays/03_PointersAndArrays.vcxproj" Id="c3481d2d-794a-4771-b0fb-bc8d0603de50" />
+  <Project Path="04_StructsAndBits/04_StructsAndBits.vcxproj" Id="755781ec-81c3-4563-857b-31a1242e6b78" />
+  <Project Path="05_CppOverC/05_CppOverC.vcxproj" Id="8b637328-8906-4d53-b018-09fb2982ff2a" />
+</Solution>
