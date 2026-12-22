@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Збірка
+[Dd]ebug/
+[Rr]elease/
+x64/
+Win32/
+ARM64/
+out/
+build/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+*.idb
+*.pch
+
+# VS Code
+.vscode/
